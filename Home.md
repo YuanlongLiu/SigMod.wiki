@@ -1,1 +1,1 @@
-An tutorial of SigMod will be added soon.
+A tutorial of SigMod will be added soon.
