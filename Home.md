@@ -1,3 +1,1 @@
-``Welcome to the SigMod wiki!
-
-`\lambda`
+An tutorial of SigMod will be added soon.
